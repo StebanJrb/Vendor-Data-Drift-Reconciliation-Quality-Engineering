@@ -21,4 +21,4 @@ SQLAlchemy>=2.0,<3.0
 psycopg2-binary>=2.9,<3.0
 
 # --- Experiment / quality-metric tracking ---
-mlflow>=2.14,<3.0
+mlflow>=3.18,<3.19
