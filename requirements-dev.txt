@@ -2,7 +2,7 @@
 
 pytest>=9.2,<9.3
 pytest-cov>=5.0,<6.0
-black>=26.10,<26.11
+black>=26.12,<26.13
 ruff>=0.5,<1.0
 pre-commit>=3.7,<4.0
 faker>=25.0,<26.0    # handy for src/generator/ synthetic names, addresses, typos
