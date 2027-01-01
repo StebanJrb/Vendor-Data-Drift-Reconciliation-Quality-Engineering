@@ -5,4 +5,4 @@ pytest-cov>=5.0,<6.0
 black>=26.10,<26.11
 ruff>=0.5,<1.0
 pre-commit>=3.7,<4.0
-faker>=25.0,<26.0    # handy for src/generator/ synthetic names, addresses, typos
+faker>=40.83,<40.84    # handy for src/generator/ synthetic names, addresses, typos
